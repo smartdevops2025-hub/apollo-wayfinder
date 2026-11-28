@@ -67,10 +67,9 @@
             object-fit: contain; 
             margin: 0 auto;
             display: block;
-            background-color: white; /* Keeps the background white inside the curve */
-            border-radius: 20px;     /* THIS ADDS THE CURVE to the corners */
-            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.15); /* Adds a soft shadow around the curve */
-        }
+            background-color: white;
+            border-radius: 20px;
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.15);
         }
         
         .hospital-subtitle {
@@ -359,12 +358,20 @@
             <p id="deptDescInsurance">Health insurance & claims</p>
         </div>
 
-        <!-- Canteen Department (NEW) -->
+        <!-- Canteen Department -->
         <div class="department-box" data-name="canteen" data-keywords="canteen food cafe restaurant eat drink beverages sukham">
             <div class="department-icon">🍽️</div>
             <h3 id="deptNameCanteen">Canteen</h3>
             <p class="department-location" id="deptFloorCanteen">Ground Floor</p>
             <p id="deptDescCanteen">Food & beverages</p>
+        </div>
+
+        <!-- Pharmacy Department (NEW) -->
+        <div class="department-box" data-name="pharmacy" data-keywords="pharmacy medicine drugs tablets chemist medical store">
+            <div class="department-icon">💊</div>
+            <h3 id="deptNamePharmacy">Pharmacy</h3>
+            <p class="department-location" id="deptFloorPharmacy">Ground Floor</p>
+            <p id="deptDescPharmacy">Medicines & medical supplies</p>
         </div>
 
     </div>
@@ -428,7 +435,8 @@
                 dept: {
                     admission: { name: "Admission", location: "Ground Floor", description: "Patient admission & registration" },
                     insurance: { name: "Insurance", location: "Ground Floor", description: "Health insurance & claims" },
-                    canteen: { name: "Canteen", location: "Ground Floor", description: "Food & beverages" }
+                    canteen: { name: "Canteen", location: "Ground Floor", description: "Food & beverages" },
+                    pharmacy: { name: "Pharmacy", location: "Ground Floor", description: "Medicines & medical supplies" }
                 }
             },
             hi: {
@@ -439,7 +447,8 @@
                 dept: {
                     admission: { name: "प्रवेश (Admission)", location: "ग्राउंड फ्लोर", description: "रोगी प्रवेश और पंजीकरण" },
                     insurance: { name: "बीमा (Insurance)", location: "ग्राउंड फ्लोर", description: "स्वास्थ्य बीमा और दावे" },
-                    canteen: { name: "कैंटीन", location: "ग्राउंड फ्लोर", description: "खाना और पेय" }
+                    canteen: { name: "कैंटीन", location: "ग्राउंड फ्लोर", description: "खाना और पेय" },
+                    pharmacy: { name: "फार्मेसी", location: "ग्राउंड फ्लोर", description: "दवाइयाँ और चिकित्सा आपूर्ति" }
                 }
             },
             ml: {
@@ -450,7 +459,8 @@
                 dept: {
                     admission: { name: "അഡ്മിഷൻ", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "രോഗി പ്രവേശനവും രജിസ്ട്രേഷനും" },
                     insurance: { name: "ഇൻഷുറൻസ്", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "ആരോഗ്യ ഇൻഷുറൻസും ക്ലെയിമുകളും" },
-                    canteen: { name: "കാന്റീൻ", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "ഭക്ഷണവും പാനീയങ്ങളും" }
+                    canteen: { name: "കാന്റീൻ", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "ഭക്ഷണവും പാനീയങ്ങളും" },
+                    pharmacy: { name: "ഫാർമസി", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "മരുന്നുകളും മെഡിക്കൽ ഉപകരണങ്ങളും" }
                 }
             },
             ta: {
@@ -461,7 +471,8 @@
                 dept: {
                     admission: { name: "சேர்க்கை", location: "தரை தளம்", description: "நோயாளி சேர்க்கை மற்றும் பதிவு" },
                     insurance: { name: "காப்பீடு", location: "தரை தளம்", description: "சுகாதார காப்பீடு மற்றும் உரிமைகோரல்கள்" },
-                    canteen: { name: "உணவகம்", location: "தரை தளம்", description: "உணவு & பானங்கள்" }
+                    canteen: { name: "உணவகம்", location: "தரை தளம்", description: "உணவு & பானங்கள்" },
+                    pharmacy: { name: "மருந்தகம்", location: "தரை தளம்", description: "மருந்துகள் & மருத்துவ பொருட்கள்" }
                 }
             },
             ar: {
@@ -472,7 +483,8 @@
                 dept: {
                     admission: { name: "القبول", location: "الطابق الأرضي", description: "قبول المرضى والتسجيل" },
                     insurance: { name: "التأمين", location: "الطابق الأرضي", description: "التأمين الصحي والمطالبات" },
-                    canteen: { name: "الكافيتريا", location: "الطابق الأرضي", description: "طعام ومشروبات" }
+                    canteen: { name: "الكافيتريا", location: "الطابق الأرضي", description: "طعام ومشروبات" },
+                    pharmacy: { name: "الصيدلية", location: "الطابق الأرضي", description: "الأدوية والمستلزمات الطبية" }
                 }
             }
         };
@@ -534,6 +546,12 @@
             document.getElementById('deptNameCanteen').textContent = canteen.name;
             document.getElementById('deptFloorCanteen').textContent = canteen.location;
             document.getElementById('deptDescCanteen').textContent = canteen.description;
+
+            // Update Pharmacy
+            const pharmacy = t.dept.pharmacy;
+            document.getElementById('deptNamePharmacy').textContent = pharmacy.name;
+            document.getElementById('deptFloorPharmacy').textContent = pharmacy.location;
+            document.getElementById('deptDescPharmacy').textContent = pharmacy.description;
         }
 
         function initializeSearch() {
@@ -579,6 +597,8 @@
                         window.location.href = 'insurance.html';
                     } else if (departmentName === 'canteen') {
                         window.location.href = 'canteen.html';
+                    } else if (departmentName === 'pharmacy') {
+                        window.location.href = 'pharmacy.html';
                     } else {
                         alert('Directions for ' + departmentName + ' coming soon!');
                     }
