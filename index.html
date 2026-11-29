@@ -405,6 +405,14 @@
             <p id="deptDescRadiology">X-rays, scans & imaging</p>
         </div>
 
+        <!-- Emergency Department (NEW) -->
+        <div class="department-box" data-name="emergency" data-keywords="emergency accident trauma ambulance urgent care">
+            <div class="department-icon">🚑</div>
+            <h3 id="deptNameEmergency">Emergency</h3>
+            <p class="department-location" id="deptFloorEmergency">Ground Floor</p>
+            <p id="deptDescEmergency">Emergency care & trauma</p>
+        </div>
+
     </div>
 
     <button class="back-to-top" id="backToTop" onclick="scrollToTop()" aria-label="Back to top">↑</button>
@@ -469,7 +477,8 @@
                     canteen: { name: "Canteen", location: "Basement Floor", description: "Food & beverages" },
                     pharmacy: { name: "Pharmacy", location: "Ground Floor", description: "Medicines & medical supplies" },
                     healthCheck: { name: "Apollo Health Check", location: "Ground Floor", description: "Health checks & diagnostics" },
-                    radiology: { name: "Radiology", location: "Basement Floor", description: "X-rays, scans & imaging" }
+                    radiology: { name: "Radiology", location: "Basement Floor", description: "X-rays, scans & imaging" },
+                    emergency: { name: "Emergency", location: "Ground Floor", description: "Emergency care & trauma" }
                 }
             },
             hi: {
@@ -483,7 +492,8 @@
                     canteen: { name: "कैंटीन", location: "बेसमेंट फ्लोर", description: "खाना और पेय" },
                     pharmacy: { name: "फार्मेसी", location: "ग्राउंड फ्लोर", description: "दवाइयाँ और चिकित्सा आपूर्ति" },
                     healthCheck: { name: "अपोलो हेल्थ चेक", location: "ग्राउंड फ्लोर", description: "स्वास्थ्य जांच और निदान" },
-                    radiology: { name: "रेडियोलॉजी", location: "बेसमेंट फ्लोर", description: "एक्स-रे, स्कैन और इमेजिंग" }
+                    radiology: { name: "रेडियोलॉजी", location: "बेसमेंट फ्लोर", description: "एक्स-रे, स्कैन और इमेजिंग" },
+                    emergency: { name: "आपातकालीन (Emergency)", location: "ग्राउंड फ्लोर", description: "आपातकालीन देखभाल और आघात" }
                 }
             },
             ml: {
@@ -497,7 +507,8 @@
                     canteen: { name: "കാന്റീൻ", location: "ബേസ്മെന്റ് ഫ്ലോർ", description: "ഭക്ഷണവും പാനീയങ്ങളും" },
                     pharmacy: { name: "ഫാർമസി", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "മരുന്നുകളും മെഡിക്കൽ ഉപകരണങ്ങളും" },
                     healthCheck: { name: "അപ്പോളോ ഹെൽത്ത് ചെക്ക്", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "ആരോഗ്യ പരിശോധനകളും ഡയഗ്നോസ്റ്റിക്സും" },
-                    radiology: { name: "റേഡിയോളജി", location: "ബേസ്മെന്റ് ഫ്ലോർ", description: "എക്സ്-റേ, സ്കാനുകൾ, ഇമേജിംഗ്" }
+                    radiology: { name: "റേഡിയോളജി", location: "ബേസ്മെന്റ് ഫ്ലോർ", description: "എക്സ്-റേ, സ്കാനുകൾ, ഇമേജിംഗ്" },
+                    emergency: { name: "എമർജൻസി", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "അടിയന്തര പരിചരണം" }
                 }
             },
             ta: {
@@ -511,7 +522,8 @@
                     canteen: { name: "உணவகம்", location: "அடித்தளம்", description: "உணவு & பானங்கள்" },
                     pharmacy: { name: "மருந்தகம்", location: "தரை தளம்", description: "மருந்துகள் & மருத்துவ பொருட்கள்" },
                     healthCheck: { name: "அப்பல்லோ ஹெல்த் செக்", location: "தரை தளம்", description: "சுகாதார பரிசோதனைகள் & நோயறிதல்" },
-                    radiology: { name: "கதிரியக்கவியல்", location: "அடித்தளம்", description: "எக்ஸ்-ரே, ஸ்கேன் & இமேஜிங்" }
+                    radiology: { name: "கதிரியக்கவியல்", location: "அடித்தளம்", description: "எக்ஸ்-ரே, ஸ்கேன் & இமேஜிங்" },
+                    emergency: { name: "அவசர சிகிச்சை", location: "தரை தளம்", description: "அவசர சிகிச்சை மற்றும் அதிர்ச்சி" }
                 }
             },
             ar: {
@@ -525,7 +537,8 @@
                     canteen: { name: "الكافيتريا", location: "الطابق السفلي", description: "طعام ومشروبات" },
                     pharmacy: { name: "الصيدلية", location: "الطابق الأرضي", description: "الأدوية والمستلزمات الطبية" },
                     healthCheck: { name: "أبولو للفحص الصحي", location: "الطابق الأرضي", description: "الفحوصات الصحية والتشخيص" },
-                    radiology: { name: "الأشعة", location: "الطابق السفلي", description: "الأشعة السينية والتصوير" }
+                    radiology: { name: "الأشعة", location: "الطابق السفلي", description: "الأشعة السينية والتصوير" },
+                    emergency: { name: "الطوارئ", location: "الطابق الأرضي", description: "رعاية الطوارئ والصدمات" }
                 }
             }
         };
@@ -605,6 +618,12 @@
             document.getElementById('deptNameRadiology').textContent = radiology.name;
             document.getElementById('deptFloorRadiology').textContent = radiology.location;
             document.getElementById('deptDescRadiology').textContent = radiology.description;
+
+            // Update Emergency
+            const emergency = t.dept.emergency;
+            document.getElementById('deptNameEmergency').textContent = emergency.name;
+            document.getElementById('deptFloorEmergency').textContent = emergency.location;
+            document.getElementById('deptDescEmergency').textContent = emergency.description;
         }
 
         function initializeSearch() {
@@ -656,6 +675,8 @@
                         window.location.href = 'healthcheck.html';
                     } else if (departmentName === 'radiology') {
                         window.location.href = 'radiology.html';
+                    } else if (departmentName === 'emergency') {
+                        window.location.href = 'emergency.html';
                     } else {
                         alert('Directions for ' + departmentName + ' coming soon!');
                     }
