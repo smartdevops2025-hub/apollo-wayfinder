@@ -267,6 +267,84 @@
         }
         
         .back-to-top:hover { background: #BFA073; transform: translateY(-2px); }
+
+        /* CAFETERIA CHOICE MODAL */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.55);
+            backdrop-filter: blur(4px);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 2000;
+            padding: 20px;
+        }
+        .modal-overlay.show { display: flex; }
+
+        .modal-box {
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 24px 20px;
+            max-width: 420px;
+            width: 100%;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+            border-top: 4px solid #0077A8;
+            animation: modalPop 0.25s ease;
+        }
+        @keyframes modalPop {
+            from { transform: scale(0.92); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        .modal-box h2 {
+            color: #0077A8;
+            text-align: center;
+            font-size: 1.25rem;
+            margin-bottom: 16px;
+            font-weight: bold;
+        }
+
+        .modal-option {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            width: 100%;
+            background: #f4f7f9;
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+            padding: 14px 16px;
+            margin-bottom: 12px;
+            cursor: pointer;
+            text-align: left;
+            transition: all 0.2s ease;
+            font-family: inherit;
+        }
+        .modal-option:hover {
+            border-color: #0077A8;
+            background: #eaf4f9;
+            transform: translateY(-2px);
+        }
+        .modal-option:active { transform: scale(0.98); }
+        .modal-option-icon { font-size: 1.8rem; }
+        .modal-option strong { display: block; color: #0077A8; font-size: 1rem; }
+        .modal-option small { color: #666; font-size: 0.85rem; }
+
+        .modal-close {
+            width: 100%;
+            background: transparent;
+            border: 2px solid #BFA073;
+            color: #BFA073;
+            padding: 10px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 0.95rem;
+            margin-top: 4px;
+            font-family: inherit;
+            transition: all 0.2s ease;
+        }
+        .modal-close:hover { background: #BFA073; color: white; }
         
         @media (max-width: 480px) {
             .departments-grid { grid-template-columns: repeat(1, 1fr); gap: 12px; }
@@ -373,6 +451,14 @@
             <p id="deptDescCanteen">Food & beverages</p>
         </div>
 
+        <!-- Cafeteria (2 locations) -->
+        <div class="department-box" data-name="cafeteria" data-keywords="cafeteria coffee tea snacks light food cafe ground floor fourth floor 4th floor">
+            <div class="department-icon">☕</div>
+            <h3 id="deptNameCafeteria">Cafeteria</h3>
+            <p class="department-location" id="deptFloorCafeteria">2 Locations</p>
+            <p id="deptDescCafeteria">Tap to choose floor</p>
+        </div>
+
         <!-- Pharmacy Department -->
         <div class="department-box" data-name="pharmacy" data-keywords="pharmacy medicine drugs tablets chemist medical store">
             <div class="department-icon">💊</div>
@@ -421,6 +507,31 @@
             <p id="deptDescOTComplex">Operation theatre complex</p>
         </div>
 
+    </div>
+
+    <!-- CAFETERIA CHOICE MODAL -->
+    <div class="modal-overlay" id="cafeteriaModal">
+        <div class="modal-box">
+            <h2 id="cafeteriaModalTitle">Choose Cafeteria</h2>
+
+            <button class="modal-option" id="cafeteriaGroundBtn">
+                <span class="modal-option-icon">☕</span>
+                <span>
+                    <strong id="cafeteriaGroundLabel">Cafeteria – Ground Floor</strong>
+                    <small id="cafeteriaGroundDesc">Coffee, tea & snacks</small>
+                </span>
+            </button>
+
+            <button class="modal-option" id="cafeteriaFourthBtn">
+                <span class="modal-option-icon">☕</span>
+                <span>
+                    <strong id="cafeteriaFourthLabel">Cafeteria – 4th Floor</strong>
+                    <small id="cafeteriaFourthDesc">Coffee, tea & snacks</small>
+                </span>
+            </button>
+
+            <button class="modal-close" id="cafeteriaCloseBtn">✕ Close</button>
+        </div>
     </div>
 
     <button class="back-to-top" id="backToTop" onclick="scrollToTop()" aria-label="Back to top">↑</button>
@@ -479,10 +590,17 @@
                 searchPlaceholder: "🔍 Type department name...",
                 searchHint: "Type to filter departments", 
                 noResults: "No departments found. Try different keywords.",
+                cafeteriaModalTitle: "Choose Cafeteria",
+                cafeteriaGroundLabel: "Cafeteria – Ground Floor",
+                cafeteriaFourthLabel: "Cafeteria – 4th Floor",
+                cafeteriaGroundDesc: "Coffee, tea & snacks",
+                cafeteriaFourthDesc: "Coffee, tea & snacks",
+                cafeteriaClose: "✕ Close",
                 dept: {
                     admission: { name: "Admission", location: "Ground Floor", description: "Patient admission & registration" },
                     insurance: { name: "Insurance", location: "Ground Floor", description: "Health insurance & claims" },
                     canteen: { name: "Canteen", location: "Basement Floor", description: "Food & beverages" },
+                    cafeteria: { name: "Cafeteria", location: "2 Locations", description: "Tap to choose floor" },
                     pharmacy: { name: "Pharmacy", location: "Ground Floor", description: "Medicines & medical supplies" },
                     healthCheck: { name: "Apollo Health Check", location: "Ground Floor", description: "Health checks & diagnostics" },
                     radiology: { name: "Radiology", location: "Basement Floor", description: "X-rays, scans & imaging" },
@@ -496,10 +614,17 @@
                 searchPlaceholder: "🔍 विभाग का नाम टाइप करें...", 
                 searchHint: "विभागों को फिल्टर करने के लिए टाइप करें",
                 noResults: "कोई विभाग नहीं मिला।", 
+                cafeteriaModalTitle: "कैफेटेरिया चुनें",
+                cafeteriaGroundLabel: "कैफेटेरिया – ग्राउंड फ्लोर",
+                cafeteriaFourthLabel: "कैफेटेरिया – चौथी मंजिल",
+                cafeteriaGroundDesc: "कॉफी, चाय और स्नैक्स",
+                cafeteriaFourthDesc: "कॉफी, चाय और स्नैक्स",
+                cafeteriaClose: "✕ बंद करें",
                 dept: {
                     admission: { name: "प्रवेश (Admission)", location: "ग्राउंड फ्लोर", description: "रोगी प्रवेश और पंजीकरण" },
                     insurance: { name: "बीमा (Insurance)", location: "ग्राउंड फ्लोर", description: "स्वास्थ्य बीमा और दावे" },
                     canteen: { name: "कैंटीन", location: "बेसमेंट फ्लोर", description: "खाना और पेय" },
+                    cafeteria: { name: "कैफेटेरिया", location: "2 स्थान", description: "फ्लोर चुनने के लिए टैप करें" },
                     pharmacy: { name: "फार्मेसी", location: "ग्राउंड फ्लोर", description: "दवाइयाँ और चिकित्सा आपूर्ति" },
                     healthCheck: { name: "अपोलो हेल्थ चेक", location: "ग्राउंड फ्लोर", description: "स्वास्थ्य जांच और निदान" },
                     radiology: { name: "रेडियोलॉजी", location: "बेसमेंट फ्लोर", description: "एक्स-रे, स्कैन और इमेजिंग" },
@@ -513,10 +638,17 @@
                 searchPlaceholder: "🔍 വകുപ്പ് പേര് ടൈപ്പ് ചെയ്യുക...", 
                 searchHint: "ഫിൽട്ടർ ചെയ്യാൻ ടൈപ്പ് ചെയ്യുക",
                 noResults: "വകുപ്പുകൾ കണ്ടെത്തിയില്ല.", 
+                cafeteriaModalTitle: "കഫറ്റീരിയ തിരഞ്ഞെടുക്കുക",
+                cafeteriaGroundLabel: "കഫറ്റീരിയ – ഗ്രൗണ്ട് ഫ്ലോർ",
+                cafeteriaFourthLabel: "കഫറ്റീരിയ – നാലാം നില",
+                cafeteriaGroundDesc: "കോഫി, ചായ, ലഘുഭക്ഷണം",
+                cafeteriaFourthDesc: "കോഫി, ചായ, ലഘുഭക്ഷണം",
+                cafeteriaClose: "✕ അടയ്ക്കുക",
                 dept: {
                     admission: { name: "അഡ്മിഷൻ", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "രോഗി പ്രവേശനവും രജിസ്ട്രേഷനും" },
                     insurance: { name: "ഇൻഷുറൻസ്", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "ആരോഗ്യ ഇൻഷുറൻസും ക്ലെയിമുകളും" },
                     canteen: { name: "കാന്റീൻ", location: "ബേസ്മെന്റ് ഫ്ലോർ", description: "ഭക്ഷണവും പാനീയങ്ങളും" },
+                    cafeteria: { name: "കഫറ്റീരിയ", location: "2 ലൊക്കേഷനുകൾ", description: "നില തിരഞ്ഞെടുക്കാൻ ടാപ്പ് ചെയ്യുക" },
                     pharmacy: { name: "ഫാർമസി", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "മരുന്നുകളും മെഡിക്കൽ ഉപകരണങ്ങളും" },
                     healthCheck: { name: "അപ്പോളോ ഹെൽത്ത് ചെക്ക്", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "ആരോഗ്യ പരിശോധനകളും ഡയഗ്നോസ്റ്റിക്സും" },
                     radiology: { name: "റേഡിയോളജി", location: "ബേസ്മെന്റ് ഫ്ലോർ", description: "എക്സ്-റേ, സ്കാനുകൾ, ഇമേജിംഗ്" },
@@ -530,10 +662,17 @@
                 searchPlaceholder: "🔍 துறையின் பெயரை உள்ளிடவும்...", 
                 searchHint: "துறைகளை வடிகட்ட தட்டச்சு செய்யவும்",
                 noResults: "துறைகள் எதுவும் கிடைக்கவில்லை.", 
+                cafeteriaModalTitle: "கஃபேட்டேரியாவைத் தேர்ந்தெடுக்கவும்",
+                cafeteriaGroundLabel: "கஃபேட்டேரியா – தரை தளம்",
+                cafeteriaFourthLabel: "கஃபேட்டேரியா – நான்காம் மாடி",
+                cafeteriaGroundDesc: "காபி, தேநீர் & சிற்றுண்டி",
+                cafeteriaFourthDesc: "காபி, தேநீர் & சிற்றுண்டி",
+                cafeteriaClose: "✕ மூடு",
                 dept: {
                     admission: { name: "சேர்க்கை", location: "தரை தளம்", description: "நோயாளி சேர்க்கை மற்றும் பதிவு" },
                     insurance: { name: "காப்பீடு", location: "தரை தளம்", description: "சுகாதார காப்பீடு மற்றும் உரிமைகோரல்கள்" },
                     canteen: { name: "உணவகம்", location: "அடித்தளம்", description: "உணவு & பானங்கள்" },
+                    cafeteria: { name: "கஃபேட்டேரியா", location: "2 இடங்கள்", description: "மாடியைத் தேர்ந்தெடுக்க தட்டவும்" },
                     pharmacy: { name: "மருந்தகம்", location: "தரை தளம்", description: "மருந்துகள் & மருத்துவ பொருட்கள்" },
                     healthCheck: { name: "அப்பல்லோ ஹெல்த் செக்", location: "தரை தளம்", description: "சுகாதார பரிசோதனைகள் & நோயறிதல்" },
                     radiology: { name: "கதிரியக்கவியல்", location: "அடித்தளம்", description: "எக்ஸ்-ரே, ஸ்கேன் & இமேஜிங்" },
@@ -547,10 +686,17 @@
                 searchPlaceholder: "🔍 اكتب اسم القسم...", 
                 searchHint: "اكتب لتصفية الأقسام",
                 noResults: "لم يتم العثور على أقسام.", 
+                cafeteriaModalTitle: "اختر الكافيتريا",
+                cafeteriaGroundLabel: "الكافيتريا – الطابق الأرضي",
+                cafeteriaFourthLabel: "الكافيتريا – الطابق الرابع",
+                cafeteriaGroundDesc: "قهوة وشاي ووجبات خفيفة",
+                cafeteriaFourthDesc: "قهوة وشاي ووجبات خفيفة",
+                cafeteriaClose: "✕ إغلاق",
                 dept: {
                     admission: { name: "القبول", location: "الطابق الأرضي", description: "قبول المرضى والتسجيل" },
                     insurance: { name: "التأمين", location: "الطابق الأرضي", description: "التأمين الصحي والمطالبات" },
                     canteen: { name: "الكافيتريا", location: "الطابق السفلي", description: "طعام ومشروبات" },
+                    cafeteria: { name: "الكافيتريا", location: "موقعان", description: "اضغط لاختيار الطابق" },
                     pharmacy: { name: "الصيدلية", location: "الطابق الأرضي", description: "الأدوية والمستلزمات الطبية" },
                     healthCheck: { name: "أبولو للفحص الصحي", location: "الطابق الأرضي", description: "الفحوصات الصحية والتشخيص" },
                     radiology: { name: "الأشعة", location: "الطابق السفلي", description: "الأشعة السينية والتصوير" },
@@ -567,7 +713,40 @@
             initializeLanguage();
             initializeSearch();
             initializeBackToTop();
+            initializeCafeteriaModal();
         });
+
+        function initializeCafeteriaModal() {
+            const modal = document.getElementById('cafeteriaModal');
+            const groundBtn = document.getElementById('cafeteriaGroundBtn');
+            const fourthBtn = document.getElementById('cafeteriaFourthBtn');
+            const closeBtn = document.getElementById('cafeteriaCloseBtn');
+
+            groundBtn.addEventListener('click', function() {
+                window.location.href = 'cafeteriaground.html';
+            });
+            fourthBtn.addEventListener('click', function() {
+                window.location.href = 'cafeteriafourth.html';
+            });
+            closeBtn.addEventListener('click', function() {
+                modal.classList.remove('show');
+            });
+            modal.addEventListener('click', function(e) {
+                if (e.target === modal) {
+                    modal.classList.remove('show');
+                }
+            });
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') {
+                    modal.classList.remove('show');
+                }
+            });
+        }
+
+        function openCafeteriaModal() {
+            document.getElementById('cafeteriaModal').classList.add('show');
+        }
+        window.openCafeteriaModal = openCafeteriaModal;
 
         function initializeLanguage() {
             const savedLanguage = localStorage.getItem('selectedLanguage') || 'en';
@@ -600,6 +779,14 @@
             document.getElementById('searchInput').placeholder = t.searchPlaceholder;
             document.getElementById('searchHintText').textContent = t.searchHint;
             document.getElementById('noResults').textContent = t.noResults;
+
+            // Modal texts
+            document.getElementById('cafeteriaModalTitle').textContent = t.cafeteriaModalTitle;
+            document.getElementById('cafeteriaGroundLabel').textContent = t.cafeteriaGroundLabel;
+            document.getElementById('cafeteriaFourthLabel').textContent = t.cafeteriaFourthLabel;
+            document.getElementById('cafeteriaGroundDesc').textContent = t.cafeteriaGroundDesc;
+            document.getElementById('cafeteriaFourthDesc').textContent = t.cafeteriaFourthDesc;
+            document.getElementById('cafeteriaCloseBtn').textContent = t.cafeteriaClose;
             
             const admission = t.dept.admission;
             document.getElementById('deptNameAdmission').textContent = admission.name;
@@ -615,6 +802,11 @@
             document.getElementById('deptNameCanteen').textContent = canteen.name;
             document.getElementById('deptFloorCanteen').textContent = canteen.location;
             document.getElementById('deptDescCanteen').textContent = canteen.description;
+
+            const cafeteria = t.dept.cafeteria;
+            document.getElementById('deptNameCafeteria').textContent = cafeteria.name;
+            document.getElementById('deptFloorCafeteria').textContent = cafeteria.location;
+            document.getElementById('deptDescCafeteria').textContent = cafeteria.description;
 
             const pharmacy = t.dept.pharmacy;
             document.getElementById('deptNamePharmacy').textContent = pharmacy.name;
@@ -689,6 +881,8 @@
                         window.location.href = 'insurance.html';
                     } else if (departmentName === 'canteen') {
                         window.location.href = 'canteen.html';
+                    } else if (departmentName === 'cafeteria') {
+                        openCafeteriaModal();
                     } else if (departmentName === 'pharmacy') {
                         window.location.href = 'pharmacy.html';
                     } else if (departmentName === 'healthcheck') {
