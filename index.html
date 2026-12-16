@@ -405,6 +405,14 @@
             <p id="deptDescEmergency">Emergency care & trauma</p>
         </div>
 
+        <!-- ICU Complex -->
+        <div class="department-box" data-name="icucomplex" data-keywords="icu complex intensive care critical care icu third floor 3rd floor">
+            <div class="department-icon">🏥</div>
+            <h3 id="deptNameICUComplex">ICU Complex</h3>
+            <p class="department-location" id="deptFloorICUComplex">3rd Floor</p>
+            <p id="deptDescICUComplex">Intensive care & critical care</p>
+        </div>
+
         <!-- OT Complex -->
         <div class="department-box" data-name="otcomplex" data-keywords="ot complex operation theatre operation theater surgery surgical second floor 2nd floor">
             <div class="department-icon">🏥</div>
@@ -479,6 +487,7 @@
                     healthCheck: { name: "Apollo Health Check", location: "Ground Floor", description: "Health checks & diagnostics" },
                     radiology: { name: "Radiology", location: "Basement Floor", description: "X-rays, scans & imaging" },
                     emergency: { name: "Emergency", location: "Basement Floor", description: "Emergency care & trauma" },
+                    icucomplex: { name: "ICU Complex", location: "3rd Floor", description: "Intensive care & critical care" },
                     otcomplex: { name: "OT Complex", location: "2nd Floor", description: "Operation theatre complex" }
                 }
             },
@@ -495,6 +504,7 @@
                     healthCheck: { name: "अपोलो हेल्थ चेक", location: "ग्राउंड फ्लोर", description: "स्वास्थ्य जांच और निदान" },
                     radiology: { name: "रेडियोलॉजी", location: "बेसमेंट फ्लोर", description: "एक्स-रे, स्कैन और इमेजिंग" },
                     emergency: { name: "आपातकालीन (Emergency)", location: "बेसमेंट फ्लोर", description: "आपातकालीन देखभाल और आघात" },
+                    icucomplex: { name: "आईसीयू कॉम्प्लेक्स", location: "तीसरी मंजिल", description: "गहन देखभाल और महत्वपूर्ण देखभाल" },
                     otcomplex: { name: "ओटी कॉम्प्लेक्स", location: "दूसरी मंजिल", description: "ऑपरेशन थिएटर कॉम्प्लेक्स" }
                 }
             },
@@ -511,6 +521,7 @@
                     healthCheck: { name: "അപ്പോളോ ഹെൽത്ത് ചെക്ക്", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "ആരോഗ്യ പരിശോധനകളും ഡയഗ്നോസ്റ്റിക്സും" },
                     radiology: { name: "റേഡിയോളജി", location: "ബേസ്മെന്റ് ഫ്ലോർ", description: "എക്സ്-റേ, സ്കാനുകൾ, ഇമേജിംഗ്" },
                     emergency: { name: "എമർജൻസി", location: "ബേസ്മെന്റ് ഫ്ലോർ", description: "അടിയന്തര പരിചരണം" },
+                    icucomplex: { name: "ഐസിയു കോംപ്ലക്സ്", location: "മൂന്നാം നില", description: "തീവ്രപരിചരണവും ക്രിട്ടിക്കൽ കെയറും" },
                     otcomplex: { name: "ഒടി കോംപ്ലക്സ്", location: "രണ്ടാം നില", description: "ഓപ്പറേഷൻ തിയേറ്റർ കോംപ്ലക്സ്" }
                 }
             },
@@ -527,6 +538,7 @@
                     healthCheck: { name: "அப்பல்லோ ஹெல்த் செக்", location: "தரை தளம்", description: "சுகாதார பரிசோதனைகள் & நோயறிதல்" },
                     radiology: { name: "கதிரியக்கவியல்", location: "அடித்தளம்", description: "எக்ஸ்-ரே, ஸ்கேன் & இமேஜிங்" },
                     emergency: { name: "அவசர சிகிச்சை", location: "அடித்தளம்", description: "அவசர சிகிச்சை மற்றும் அதிர்ச்சி" },
+                    icucomplex: { name: "ஐசியூ வளாகம்", location: "மூன்றாம் மாடி", description: "தீவிர சிகிச்சை & நெருக்கடி சிகிச்சை" },
                     otcomplex: { name: "ஓடி வளாகம்", location: "இரண்டாம் மாடி", description: "அறுவை சிகிச்சை அரங்கு வளாகம்" }
                 }
             },
@@ -543,6 +555,7 @@
                     healthCheck: { name: "أبولو للفحص الصحي", location: "الطابق الأرضي", description: "الفحوصات الصحية والتشخيص" },
                     radiology: { name: "الأشعة", location: "الطابق السفلي", description: "الأشعة السينية والتصوير" },
                     emergency: { name: "الطوارئ", location: "الطابق السفلي", description: "رعاية الطوارئ والصدمات" },
+                    icucomplex: { name: "مجمع العناية المركزة", location: "الطابق الثالث", description: "العناية المركزة والرعاية الحرجة" },
                     otcomplex: { name: "مجمع العمليات", location: "الطابق الثاني", description: "مجمع غرف العمليات" }
                 }
             }
@@ -623,6 +636,11 @@
             document.getElementById('deptFloorEmergency').textContent = emergency.location;
             document.getElementById('deptDescEmergency').textContent = emergency.description;
 
+            const icucomplex = t.dept.icucomplex;
+            document.getElementById('deptNameICUComplex').textContent = icucomplex.name;
+            document.getElementById('deptFloorICUComplex').textContent = icucomplex.location;
+            document.getElementById('deptDescICUComplex').textContent = icucomplex.description;
+
             const otcomplex = t.dept.otcomplex;
             document.getElementById('deptNameOTComplex').textContent = otcomplex.name;
             document.getElementById('deptFloorOTComplex').textContent = otcomplex.location;
@@ -679,6 +697,8 @@
                         window.location.href = 'radiology.html';
                     } else if (departmentName === 'emergency') {
                         window.location.href = 'emergency.html';
+                    } else if (departmentName === 'icucomplex') {
+                        window.location.href = 'icucomplex.html';
                     } else if (departmentName === 'otcomplex') {
                         window.location.href = 'otcomplex.html';
                     } else {
