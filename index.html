@@ -346,11 +346,33 @@
         }
         .modal-close:hover { background: #BFA073; color: white; }
         
+        /* ✅ MOBILE: 2 COLUMNS PER ROW */
         @media (max-width: 480px) {
-            .departments-grid { grid-template-columns: repeat(1, 1fr); gap: 12px; }
-            .department-box { padding: 20px 15px; min-height: 130px; }
-            .department-icon { font-size: 2.2rem; }
-            .department-box h3 { font-size: 1.1rem; }
+            .departments-grid { 
+                grid-template-columns: repeat(2, 1fr); 
+                gap: 10px; 
+            }
+            .department-box { 
+                padding: 14px 8px; 
+                min-height: 118px; 
+            }
+            .department-icon { 
+                font-size: 1.8rem; 
+                margin-bottom: 6px; 
+            }
+            .department-box h3 { 
+                font-size: 0.92rem; 
+                margin-bottom: 4px; 
+            }
+            .department-location { 
+                font-size: 0.65rem; 
+                padding: 2px 6px; 
+                margin-bottom: 3px; 
+            }
+            .department-box p { 
+                font-size: 0.72rem; 
+                line-height: 1.2; 
+            }
             .hospital-subtitle { font-size: 1.2rem; }
             .hospital-logo { max-height: 130px; max-width: 250px; }
             .language-btn { padding: 6px 10px; font-size: 0.85rem; min-width: 60px; }
