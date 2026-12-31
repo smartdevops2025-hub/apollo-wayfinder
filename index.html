@@ -553,7 +553,7 @@
             <p id="deptDescUrology">Urinary & kidney care</p>
         </div>
 
-        <!-- Dermatology (FIRST FLOOR) -->
+        <!-- Dermatology -->
         <div class="department-box" data-name="dermatology" data-keywords="dermatology skin hair nail allergy skin specialist dermatologist">
             <div class="department-icon">🧴</div>
             <h3 id="deptNameDermatology">Dermatology</h3>
@@ -561,12 +561,44 @@
             <p id="deptDescDermatology">Skin, hair & nail care</p>
         </div>
 
-        <!-- Gastroenterology (FIRST FLOOR) -->
+        <!-- Gastroenterology -->
         <div class="department-box" data-name="gastroenterology" data-keywords="gastroenterology gastro stomach liver digestive endoscopy gastroenterologist">
             <div class="department-icon">🥼</div>
             <h3 id="deptNameGastroenterology">Gastroenterology</h3>
             <p class="department-location" id="deptFloorGastroenterology">First Floor</p>
             <p id="deptDescGastroenterology">Digestive system care</p>
+        </div>
+
+        <!-- Dialysis (GROUND FLOOR) -->
+        <div class="department-box" data-name="dialysis" data-keywords="dialysis kidney renal haemodialysis hemodialysis nephrology">
+            <div class="department-icon">💉</div>
+            <h3 id="deptNameDialysis">Dialysis</h3>
+            <p class="department-location" id="deptFloorDialysis">Ground Floor</p>
+            <p id="deptDescDialysis">Kidney dialysis & renal care</p>
+        </div>
+
+        <!-- Ophthalmology (GROUND FLOOR) -->
+        <div class="department-box" data-name="ophthalmology" data-keywords="ophthalmology eye eyes vision cataract retina ophthalmologist eye checkup">
+            <div class="department-icon">👁️</div>
+            <h3 id="deptNameOphthalmology">Ophthalmology</h3>
+            <p class="department-location" id="deptFloorOphthalmology">Ground Floor</p>
+            <p id="deptDescOphthalmology">Eye care & vision treatment</p>
+        </div>
+
+        <!-- ECHS / MEDISEP -->
+        <div class="department-box" data-name="echsmedisep" data-keywords="echs medisep medicep mediclaim ex-servicemen insurance claim military pension">
+            <div class="department-icon">🎖️</div>
+            <h3 id="deptNameECHSMedisep">ECHS / MEDISEP</h3>
+            <p class="department-location" id="deptFloorECHSMedisep">Ground Floor</p>
+            <p id="deptDescECHSMedisep">Ex-servicemen & state health scheme</p>
+        </div>
+
+        <!-- IPR (International Patient Relation) -->
+        <div class="department-box" data-name="ipr" data-keywords="ipr international patient relation relations foreigner overseas medical tourism translator visa desk">
+            <div class="department-icon">🌍</div>
+            <h3 id="deptNameIPR">International Patient Relation</h3>
+            <p class="department-location" id="deptFloorIPR">Ground Floor</p>
+            <p id="deptDescIPR">International patient support & relations</p>
         </div>
 
     </div>
@@ -673,7 +705,11 @@
                     bloodbank: { name: "Blood Bank", location: "First Floor", description: "Blood donation & transfusion" },
                     urology: { name: "Urology", location: "First Floor", description: "Urinary & kidney care" },
                     dermatology: { name: "Dermatology", location: "First Floor", description: "Skin, hair & nail care" },
-                    gastroenterology: { name: "Gastroenterology", location: "First Floor", description: "Digestive system care" }
+                    gastroenterology: { name: "Gastroenterology", location: "First Floor", description: "Digestive system care" },
+                    dialysis: { name: "Dialysis", location: "Ground Floor", description: "Kidney dialysis & renal care" },
+                    ophthalmology: { name: "Ophthalmology", location: "Ground Floor", description: "Eye care & vision treatment" },
+                    echsmedisep: { name: "ECHS / MEDISEP", location: "Ground Floor", description: "Ex-servicemen & state health scheme" },
+                    ipr: { name: "International Patient Relation", location: "Ground Floor", description: "International patient support & relations" }
                 }
             },
             hi: {
@@ -702,7 +738,11 @@
                     bloodbank: { name: "ब्लड बैंक", location: "पहली मंजिल", description: "रक्तदान और ट्रांसफ्यूजन" },
                     urology: { name: "यूरोलॉजी", location: "पहली मंजिल", description: "मूत्र और गुर्दा देखभाल" },
                     dermatology: { name: "डर्मेटोलॉजी", location: "पहली मंजिल", description: "त्वचा, बाल और नाखून देखभाल" },
-                    gastroenterology: { name: "गैस्ट्रोएंटेरोलॉजी", location: "पहली मंजिल", description: "पाचन तंत्र की देखभाल" }
+                    gastroenterology: { name: "गैस्ट्रोएंटेरोलॉजी", location: "पहली मंजिल", description: "पाचन तंत्र की देखभाल" },
+                    dialysis: { name: "डायलिसिस", location: "ग्राउंड फ्लोर", description: "किडनी डायलिसिस और गुर्दा देखभाल" },
+                    ophthalmology: { name: "नेत्र रोग विज्ञान", location: "ग्राउंड फ्लोर", description: "आंखों की देखभाल और दृष्टि उपचार" },
+                    echsmedisep: { name: "ईसीएचएस / मेडिसेप", location: "ग्राउंड फ्लोर", description: "भूतपूर्व सैनिक और राज्य स्वास्थ्य योजना" },
+                    ipr: { name: "अंतर्राष्ट्रीय रोगी संबंध (IPR)", location: "ग्राउंड फ्लोर", description: "अंतर्राष्ट्रीय रोगी सहायता और संबंध" }
                 }
             },
             ml: {
@@ -731,7 +771,11 @@
                     bloodbank: { name: "ബ്ലഡ് ബാങ്ക്", location: "ഒന്നാം നില", description: "രക്തദാനവും ട്രാൻസ്ഫ്യൂഷനും" },
                     urology: { name: "യൂറോളജി", location: "ഒന്നാം നില", description: "മൂത്രവും വൃക്കയും പരിചരണം" },
                     dermatology: { name: "ഡെർമറ്റോളജി", location: "ഒന്നാം നില", description: "ചർമ്മം, മുടി, നഖ പരിചരണം" },
-                    gastroenterology: { name: "ഗാസ്ട്രോഎന്ററോളജി", location: "ഒന്നാം നില", description: "ദഹനവ്യവസ്ഥ പരിചരണം" }
+                    gastroenterology: { name: "ഗാസ്ട്രോഎന്ററോളജി", location: "ഒന്നാം നില", description: "ദഹനവ്യവസ്ഥ പരിചരണം" },
+                    dialysis: { name: "ഡയാലിസിസ്", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "വൃക്ക ഡയാലിസിസും റീനൽ പരിചരണവും" },
+                    ophthalmology: { name: "ഒഫ്താൽമോളജി", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "കണ്ണ് പരിചരണവും കാഴ്ച ചികിത്സയും" },
+                    echsmedisep: { name: "ഇസിഎച്ച്എസ് / മെഡിസെപ്പ്", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "മുൻ സൈനികർക്കും സംസ്ഥാന ആരോഗ്യ പദ്ധതിക്കും" },
+                    ipr: { name: "ഇന്റർനാഷണൽ പേഷ്യന്റ് റിലേഷൻ", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "അന്താരാഷ്ട്ര രോഗി പിന്തുണയും ബന്ധവും" }
                 }
             },
             ta: {
@@ -760,7 +804,11 @@
                     bloodbank: { name: "இரத்த வங்கி", location: "முதல் மாடி", description: "இரத்த தானம் & மாற்றுத்திறன்" },
                     urology: { name: "சிறுநீரகவியல்", location: "முதல் மாடி", description: "சிறுநீர் & சிறுநீரக பராமரிப்பு" },
                     dermatology: { name: "தோல் மருத்துவம்", location: "முதல் மாடி", description: "தோல், முடி & நக பராமரிப்பு" },
-                    gastroenterology: { name: "இரைப்பை குடல் மருத்துவம்", location: "முதல் மாடி", description: "செரிமான அமைப்பு பராமரிப்பு" }
+                    gastroenterology: { name: "இரைப்பை குடல் மருத்துவம்", location: "முதல் மாடி", description: "செரிமான அமைப்பு பராமரிப்பு" },
+                    dialysis: { name: "டயாலிசிஸ்", location: "தரை தளம்", description: "சிறுநீரக டயாலிசிஸ் & சிறுநீரக பராமரிப்பு" },
+                    ophthalmology: { name: "கண் மருத்துவம்", location: "தரை தளம்", description: "கண் பராமரிப்பு & பார்வை சிகிச்சை" },
+                    echsmedisep: { name: "இசிஎச்சிஎஸ் / மெடிசெப்", location: "தரை தளம்", description: "முன்னாள் படையினர் & மாநில சுகாதார திட்டம்" },
+                    ipr: { name: "சர்வதேச நோயாளி உறவு", location: "தரை தளம்", description: "சர்வதேச நோயாளி ஆதரவு & உறவுகள்" }
                 }
             },
             ar: {
@@ -789,7 +837,11 @@
                     bloodbank: { name: "بنك الدم", location: "الطابق الأول", description: "التبرع بالدم ونقل الدم" },
                     urology: { name: "المسالك البولية", location: "الطابق الأول", description: "رعاية المسالك البولية والكلى" },
                     dermatology: { name: "الجلدية", location: "الطابق الأول", description: "رعاية الجلد والشعر والأظافر" },
-                    gastroenterology: { name: "الجهاز الهضمي", location: "الطابق الأول", description: "رعاية الجهاز الهضمي" }
+                    gastroenterology: { name: "الجهاز الهضمي", location: "الطابق الأول", description: "رعاية الجهاز الهضمي" },
+                    dialysis: { name: "غسيل الكلى", location: "الطابق الأرضي", description: "غسيل الكلى ورعاية الكلى" },
+                    ophthalmology: { name: "طب العيون", location: "الطابق الأرضي", description: "رعاية العيون وعلاج الرؤية" },
+                    echsmedisep: { name: "ECHS / MEDISEP", location: "الطابق الأرضي", description: "المتقاعدون العسكريون ونظام التأمين الصحي الحكومي" },
+                    ipr: { name: "علاقات المرضى الدوليين", location: "الطابق الأرضي", description: "دعم وعلاقات المرضى الدوليين" }
                 }
             }
         };
@@ -949,6 +1001,26 @@
             document.getElementById('deptNameGastroenterology').textContent = gastroenterology.name;
             document.getElementById('deptFloorGastroenterology').textContent = gastroenterology.location;
             document.getElementById('deptDescGastroenterology').textContent = gastroenterology.description;
+
+            const dialysis = t.dept.dialysis;
+            document.getElementById('deptNameDialysis').textContent = dialysis.name;
+            document.getElementById('deptFloorDialysis').textContent = dialysis.location;
+            document.getElementById('deptDescDialysis').textContent = dialysis.description;
+
+            const ophthalmology = t.dept.ophthalmology;
+            document.getElementById('deptNameOphthalmology').textContent = ophthalmology.name;
+            document.getElementById('deptFloorOphthalmology').textContent = ophthalmology.location;
+            document.getElementById('deptDescOphthalmology').textContent = ophthalmology.description;
+
+            const echsmedisep = t.dept.echsmedisep;
+            document.getElementById('deptNameECHSMedisep').textContent = echsmedisep.name;
+            document.getElementById('deptFloorECHSMedisep').textContent = echsmedisep.location;
+            document.getElementById('deptDescECHSMedisep').textContent = echsmedisep.description;
+
+            const ipr = t.dept.ipr;
+            document.getElementById('deptNameIPR').textContent = ipr.name;
+            document.getElementById('deptFloorIPR').textContent = ipr.location;
+            document.getElementById('deptDescIPR').textContent = ipr.description;
         }
 
         function initializeSearch() {
@@ -1017,6 +1089,14 @@
                         window.location.href = 'dermatology.html';
                     } else if (departmentName === 'gastroenterology') {
                         window.location.href = 'gastroenterology.html';
+                    } else if (departmentName === 'dialysis') {
+                        window.location.href = 'dialysis.html';
+                    } else if (departmentName === 'ophthalmology') {
+                        window.location.href = 'ophthalmology.html';
+                    } else if (departmentName === 'echsmedisep') {
+                        window.location.href = 'echsmedisep.html';
+                    } else if (departmentName === 'ipr') {
+                        window.location.href = 'ipr.html';
                     } else {
                         alert('Directions for ' + departmentName + ' coming soon!');
                     }
