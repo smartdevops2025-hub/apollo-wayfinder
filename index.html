@@ -465,7 +465,7 @@
             <p id="deptDescInsurance">Health insurance & claims</p>
         </div>
 
-        <!-- NEW: Security Desk -->
+        <!-- Security Desk -->
         <div class="department-box" data-name="securitydesk" data-keywords="security desk security guard help safety assistance lost found visitor pass">
             <div class="department-icon">👮</div>
             <h3 id="deptNameSecurityDesk">Security Desk</h3>
@@ -625,6 +625,30 @@
             <p id="deptDescDental">Dental, oral & diagnostic sciences</p>
         </div>
 
+        <!-- NEW: HR (Administrative Block) -->
+        <div class="department-box" data-name="hr" data-keywords="hr human resources administrative block personnel staff recruitment payroll admin">
+            <div class="department-icon">👥</div>
+            <h3 id="deptNameHR">HR</h3>
+            <p class="department-location" id="deptFloorHR">2nd Floor</p>
+            <p id="deptDescHR">HR & Administrative Block</p>
+        </div>
+
+        <!-- NEW: Gynaecology (4th Floor) -->
+        <div class="department-box" data-name="gynaecology" data-keywords="gynaecology gynecology gynae obstetrics pregnancy women maternity labour delivery">
+            <div class="department-icon">🤰</div>
+            <h3 id="deptNameGynaecology">Gynaecology</h3>
+            <p class="department-location" id="deptFloorGynaecology">4th Floor</p>
+            <p id="deptDescGynaecology">Women's health & maternity care</p>
+        </div>
+
+        <!-- NEW: Pediatrics (4th Floor) -->
+        <div class="department-box" data-name="pediatrics" data-keywords="pediatrics pediatric pediatrician child children baby kids neonatal nicu vaccination immunization">
+            <div class="department-icon">👶</div>
+            <h3 id="deptNamePediatrics">Pediatrics</h3>
+            <p class="department-location" id="deptFloorPediatrics">4th Floor</p>
+            <p id="deptDescPediatrics">Child care & pediatric treatment</p>
+        </div>
+
     </div>
 
     <!-- CAFETERIA CHOICE MODAL -->
@@ -736,7 +760,10 @@
                     echsmedisep: { name: "ECHS / MEDISEP", location: "Ground Floor", description: "Ex-servicemen & state health scheme" },
                     ipr: { name: "International Patient Relation", location: "Ground Floor", description: "International patient support & relations" },
                     oncology: { name: "Oncology", location: "Ground Floor", description: "Cancer care & treatment" },
-                    dental: { name: "Dental Sciences", location: "Ground Floor", description: "Dental, oral & diagnostic sciences" }
+                    dental: { name: "Dental Sciences", location: "Ground Floor", description: "Dental, oral & diagnostic sciences" },
+                    hr: { name: "HR", location: "2nd Floor", description: "HR & Administrative Block" },
+                    gynaecology: { name: "Gynaecology", location: "4th Floor", description: "Women's health & maternity care" },
+                    pediatrics: { name: "Pediatrics", location: "4th Floor", description: "Child care & pediatric treatment" }
                 }
             },
             hi: {
@@ -772,7 +799,10 @@
                     echsmedisep: { name: "ईसीएचएस / मेडिसेप", location: "ग्राउंड फ्लोर", description: "भूतपूर्व सैनिक और राज्य स्वास्थ्य योजना" },
                     ipr: { name: "अंतर्राष्ट्रीय रोगी संबंध (IPR)", location: "ग्राउंड फ्लोर", description: "अंतर्राष्ट्रीय रोगी सहायता और संबंध" },
                     oncology: { name: "ऑन्कोलॉजी", location: "ग्राउंड फ्लोर", description: "कैंसर देखभाल और उपचार" },
-                    dental: { name: "डेंटल साइंसेज", location: "ग्राउंड फ्लोर", description: "दंत, मौखिक और निदान विज्ञान" }
+                    dental: { name: "डेंटल साइंसेज", location: "ग्राउंड फ्लोर", description: "दंत, मौखिक और निदान विज्ञान" },
+                    hr: { name: "एचआर (HR)", location: "दूसरी मंजिल", description: "एचआर और प्रशासनिक ब्लॉक" },
+                    gynaecology: { name: "स्त्री रोग विज्ञान", location: "चौथी मंजिल", description: "महिला स्वास्थ्य और प्रसूति देखभाल" },
+                    pediatrics: { name: "बाल रोग विज्ञान", location: "चौथी मंजिल", description: "बाल देखभाल और बाल रोग उपचार" }
                 }
             },
             ml: {
@@ -808,7 +838,10 @@
                     echsmedisep: { name: "ഇസിഎച്ച്എസ് / മെഡിസെപ്പ്", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "മുൻ സൈനികർക്കും സംസ്ഥാന ആരോഗ്യ പദ്ധതിക്കും" },
                     ipr: { name: "ഇന്റർനാഷണൽ പേഷ്യന്റ് റിലേഷൻ", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "അന്താരാഷ്ട്ര രോഗി പിന്തുണയും ബന്ധവും" },
                     oncology: { name: "ഓങ്കോളജി", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "ക്യാൻസർ പരിചരണവും ചികിത്സയും" },
-                    dental: { name: "ഡെന്റൽ സയൻസസ്", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "ദന്ത, വായ & ഡയഗ്നോസ്റ്റിക് സയൻസസ്" }
+                    dental: { name: "ഡെന്റൽ സയൻസസ്", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "ദന്ത, വായ & ഡയഗ്നോസ്റ്റിക് സയൻസസ്" },
+                    hr: { name: "എച്ച്ആർ (HR)", location: "രണ്ടാം നില", description: "എച്ച്ആർ & അഡ്മിനിസ്ട്രേറ്റീവ് ബ്ലോക്ക്" },
+                    gynaecology: { name: "ഗൈനക്കോളജി", location: "നാലാം നില", description: "സ്ത്രീ ആരോഗ്യവും പ്രസവ പരിചരണവും" },
+                    pediatrics: { name: "പീഡിയാട്രിക്സ്", location: "നാലാം നില", description: "കുട്ടികളുടെ പരിചരണവും ചികിത്സയും" }
                 }
             },
             ta: {
@@ -844,7 +877,10 @@
                     echsmedisep: { name: "இசிஎச்சிஎஸ் / மெடிசெப்", location: "தரை தளம்", description: "முன்னாள் படையினர் & மாநில சுகாதார திட்டம்" },
                     ipr: { name: "சர்வதேச நோயாளி உறவு", location: "தரை தளம்", description: "சர்வதேச நோயாளி ஆதரவு & உறவுகள்" },
                     oncology: { name: "புற்றுநோயியல்", location: "தரை தளம்", description: "புற்றுநோய் பராமரிப்பு & சிகிச்சை" },
-                    dental: { name: "பல் மருத்துவம் & அறிவியல்", location: "தரை தளம்", description: "பல், வாய்வழி & நோயறிதல் அறிவியல்" }
+                    dental: { name: "பல் மருத்துவம் & அறிவியல்", location: "தரை தளம்", description: "பல், வாய்வழி & நோயறிதல் அறிவியல்" },
+                    hr: { name: "மனவளப் பிரிவு (HR)", location: "இரண்டாம் மாடி", description: "மனவளப் பிரிவு & நிர்வாகக் கட்டிடம்" },
+                    gynaecology: { name: "மகப்பேறு மருத்துவம்", location: "நான்காம் மாடி", description: "பெண்கள் சுகாதாரம் & மகப்பேறு பராமரிப்பு" },
+                    pediatrics: { name: "குழந்தை மருத்துவம்", location: "நான்காம் மாடி", description: "குழந்தை பராமரிப்பு & சிகிச்சை" }
                 }
             },
             ar: {
@@ -880,7 +916,10 @@
                     echsmedisep: { name: "ECHS / MEDISEP", location: "الطابق الأرضي", description: "المتقاعدون العسكريون ونظام التأمين الصحي الحكومي" },
                     ipr: { name: "علاقات المرضى الدوليين", location: "الطابق الأرضي", description: "دعم وعلاقات المرضى الدوليين" },
                     oncology: { name: "طب الأورام", location: "الطابق الأرضي", description: "رعاية وعلاج السرطان" },
-                    dental: { name: "علوم طب الأسنان", location: "الطابق الأرضي", description: "طب الأسنان والفم وعلوم التشخيص" }
+                    dental: { name: "علوم طب الأسنان", location: "الطابق الأرضي", description: "طب الأسنان والفم وعلوم التشخيص" },
+                    hr: { name: "الموارد البشرية (HR)", location: "الطابق الثاني", description: "الموارد البشرية والمبنى الإداري" },
+                    gynaecology: { name: "أمراض النساء", location: "الطابق الرابع", description: "صحة المرأة ورعاية الأمومة" },
+                    pediatrics: { name: "طب الأطفال", location: "الطابق الرابع", description: "رعاية وعلاج الأطفال" }
                 }
             }
         };
@@ -1075,6 +1114,21 @@
             document.getElementById('deptNameDental').textContent = dental.name;
             document.getElementById('deptFloorDental').textContent = dental.location;
             document.getElementById('deptDescDental').textContent = dental.description;
+
+            const hr = t.dept.hr;
+            document.getElementById('deptNameHR').textContent = hr.name;
+            document.getElementById('deptFloorHR').textContent = hr.location;
+            document.getElementById('deptDescHR').textContent = hr.description;
+
+            const gynaecology = t.dept.gynaecology;
+            document.getElementById('deptNameGynaecology').textContent = gynaecology.name;
+            document.getElementById('deptFloorGynaecology').textContent = gynaecology.location;
+            document.getElementById('deptDescGynaecology').textContent = gynaecology.description;
+
+            const pediatrics = t.dept.pediatrics;
+            document.getElementById('deptNamePediatrics').textContent = pediatrics.name;
+            document.getElementById('deptFloorPediatrics').textContent = pediatrics.location;
+            document.getElementById('deptDescPediatrics').textContent = pediatrics.description;
         }
 
         function initializeSearch() {
@@ -1157,6 +1211,12 @@
                         window.location.href = 'oncology.html';
                     } else if (departmentName === 'dental') {
                         window.location.href = 'dental.html';
+                    } else if (departmentName === 'hr') {
+                        window.location.href = 'hr.html';
+                    } else if (departmentName === 'gynaecology') {
+                        window.location.href = 'gynaecology.html';
+                    } else if (departmentName === 'pediatrics') {
+                        window.location.href = 'pediatrics.html';
                     } else {
                         alert('Directions for ' + departmentName + ' coming soon!');
                     }
