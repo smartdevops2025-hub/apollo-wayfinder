@@ -507,6 +507,46 @@
             <p id="deptDescOTComplex">Operation theatre complex</p>
         </div>
 
+        <!-- IP Billing -->
+        <div class="department-box" data-name="ipbilling" data-keywords="ip billing inpatient billing payment bill cash counter accounts invoice">
+            <div class="department-icon">💳</div>
+            <h3 id="deptNameIPBilling">IP Billing</h3>
+            <p class="department-location" id="deptFloorIPBilling">First Floor</p>
+            <p id="deptDescIPBilling">Inpatient billing & payments</p>
+        </div>
+
+        <!-- Blood Bank -->
+        <div class="department-box" data-name="bloodbank" data-keywords="blood bank donation transfusion blood group donor plasma">
+            <div class="department-icon">🩸</div>
+            <h3 id="deptNameBloodBank">Blood Bank</h3>
+            <p class="department-location" id="deptFloorBloodBank">First Floor</p>
+            <p id="deptDescBloodBank">Blood donation & transfusion</p>
+        </div>
+
+        <!-- Urology -->
+        <div class="department-box" data-name="urology" data-keywords="urology urinary kidney bladder urologist dialysis stone">
+            <div class="department-icon">💧</div>
+            <h3 id="deptNameUrology">Urology</h3>
+            <p class="department-location" id="deptFloorUrology">First Floor</p>
+            <p id="deptDescUrology">Urinary & kidney care</p>
+        </div>
+
+        <!-- Dermatology (FIRST FLOOR) -->
+        <div class="department-box" data-name="dermatology" data-keywords="dermatology skin hair nail allergy skin specialist dermatologist">
+            <div class="department-icon">🧴</div>
+            <h3 id="deptNameDermatology">Dermatology</h3>
+            <p class="department-location" id="deptFloorDermatology">First Floor</p>
+            <p id="deptDescDermatology">Skin, hair & nail care</p>
+        </div>
+
+        <!-- Gastroenterology (FIRST FLOOR) -->
+        <div class="department-box" data-name="gastroenterology" data-keywords="gastroenterology gastro stomach liver digestive endoscopy gastroenterologist">
+            <div class="department-icon">🥼</div>
+            <h3 id="deptNameGastroenterology">Gastroenterology</h3>
+            <p class="department-location" id="deptFloorGastroenterology">First Floor</p>
+            <p id="deptDescGastroenterology">Digestive system care</p>
+        </div>
+
     </div>
 
     <!-- CAFETERIA CHOICE MODAL -->
@@ -606,7 +646,12 @@
                     radiology: { name: "Radiology", location: "Basement Floor", description: "X-rays, scans & imaging" },
                     emergency: { name: "Emergency", location: "Basement Floor", description: "Emergency care & trauma" },
                     icucomplex: { name: "ICU Complex", location: "3rd Floor", description: "Intensive care & critical care" },
-                    otcomplex: { name: "OT Complex", location: "2nd Floor", description: "Operation theatre complex" }
+                    otcomplex: { name: "OT Complex", location: "2nd Floor", description: "Operation theatre complex" },
+                    ipbilling: { name: "IP Billing", location: "First Floor", description: "Inpatient billing & payments" },
+                    bloodbank: { name: "Blood Bank", location: "First Floor", description: "Blood donation & transfusion" },
+                    urology: { name: "Urology", location: "First Floor", description: "Urinary & kidney care" },
+                    dermatology: { name: "Dermatology", location: "First Floor", description: "Skin, hair & nail care" },
+                    gastroenterology: { name: "Gastroenterology", location: "First Floor", description: "Digestive system care" }
                 }
             },
             hi: {
@@ -630,7 +675,12 @@
                     radiology: { name: "रेडियोलॉजी", location: "बेसमेंट फ्लोर", description: "एक्स-रे, स्कैन और इमेजिंग" },
                     emergency: { name: "आपातकालीन (Emergency)", location: "बेसमेंट फ्लोर", description: "आपातकालीन देखभाल और आघात" },
                     icucomplex: { name: "आईसीयू कॉम्प्लेक्स", location: "तीसरी मंजिल", description: "गहन देखभाल और महत्वपूर्ण देखभाल" },
-                    otcomplex: { name: "ओटी कॉम्प्लेक्स", location: "दूसरी मंजिल", description: "ऑपरेशन थिएटर कॉम्प्लेक्स" }
+                    otcomplex: { name: "ओटी कॉम्प्लेक्स", location: "दूसरी मंजिल", description: "ऑपरेशन थिएटर कॉम्प्लेक्स" },
+                    ipbilling: { name: "आईपी बिलिंग", location: "पहली मंजिल", description: "इनपेशेंट बिलिंग और भुगतान" },
+                    bloodbank: { name: "ब्लड बैंक", location: "पहली मंजिल", description: "रक्तदान और ट्रांसफ्यूजन" },
+                    urology: { name: "यूरोलॉजी", location: "पहली मंजिल", description: "मूत्र और गुर्दा देखभाल" },
+                    dermatology: { name: "डर्मेटोलॉजी", location: "पहली मंजिल", description: "त्वचा, बाल और नाखून देखभाल" },
+                    gastroenterology: { name: "गैस्ट्रोएंटेरोलॉजी", location: "पहली मंजिल", description: "पाचन तंत्र की देखभाल" }
                 }
             },
             ml: {
@@ -654,7 +704,12 @@
                     radiology: { name: "റേഡിയോളജി", location: "ബേസ്മെന്റ് ഫ്ലോർ", description: "എക്സ്-റേ, സ്കാനുകൾ, ഇമേജിംഗ്" },
                     emergency: { name: "എമർജൻസി", location: "ബേസ്മെന്റ് ഫ്ലോർ", description: "അടിയന്തര പരിചരണം" },
                     icucomplex: { name: "ഐസിയു കോംപ്ലക്സ്", location: "മൂന്നാം നില", description: "തീവ്രപരിചരണവും ക്രിട്ടിക്കൽ കെയറും" },
-                    otcomplex: { name: "ഒടി കോംപ്ലക്സ്", location: "രണ്ടാം നില", description: "ഓപ്പറേഷൻ തിയേറ്റർ കോംപ്ലക്സ്" }
+                    otcomplex: { name: "ഒടി കോംപ്ലക്സ്", location: "രണ്ടാം നില", description: "ഓപ്പറേഷൻ തിയേറ്റർ കോംപ്ലക്സ്" },
+                    ipbilling: { name: "ഐപി ബില്ലിംഗ്", location: "ഒന്നാം നില", description: "ഇൻപേഷ്യന്റ് ബില്ലിംഗും പേയ്മെന്റുകളും" },
+                    bloodbank: { name: "ബ്ലഡ് ബാങ്ക്", location: "ഒന്നാം നില", description: "രക്തദാനവും ട്രാൻസ്ഫ്യൂഷനും" },
+                    urology: { name: "യൂറോളജി", location: "ഒന്നാം നില", description: "മൂത്രവും വൃക്കയും പരിചരണം" },
+                    dermatology: { name: "ഡെർമറ്റോളജി", location: "ഒന്നാം നില", description: "ചർമ്മം, മുടി, നഖ പരിചരണം" },
+                    gastroenterology: { name: "ഗാസ്ട്രോഎന്ററോളജി", location: "ഒന്നാം നില", description: "ദഹനവ്യവസ്ഥ പരിചരണം" }
                 }
             },
             ta: {
@@ -678,7 +733,12 @@
                     radiology: { name: "கதிரியக்கவியல்", location: "அடித்தளம்", description: "எக்ஸ்-ரே, ஸ்கேன் & இமேஜிங்" },
                     emergency: { name: "அவசர சிகிச்சை", location: "அடித்தளம்", description: "அவசர சிகிச்சை மற்றும் அதிர்ச்சி" },
                     icucomplex: { name: "ஐசியூ வளாகம்", location: "மூன்றாம் மாடி", description: "தீவிர சிகிச்சை & நெருக்கடி சிகிச்சை" },
-                    otcomplex: { name: "ஓடி வளாகம்", location: "இரண்டாம் மாடி", description: "அறுவை சிகிச்சை அரங்கு வளாகம்" }
+                    otcomplex: { name: "ஓடி வளாகம்", location: "இரண்டாம் மாடி", description: "அறுவை சிகிச்சை அரங்கு வளாகம்" },
+                    ipbilling: { name: "ஐபி பில்லிங்", location: "முதல் மாடி", description: "உள்நோயாளி பில்லிங் & கட்டணம்" },
+                    bloodbank: { name: "இரத்த வங்கி", location: "முதல் மாடி", description: "இரத்த தானம் & மாற்றுத்திறன்" },
+                    urology: { name: "சிறுநீரகவியல்", location: "முதல் மாடி", description: "சிறுநீர் & சிறுநீரக பராமரிப்பு" },
+                    dermatology: { name: "தோல் மருத்துவம்", location: "முதல் மாடி", description: "தோல், முடி & நக பராமரிப்பு" },
+                    gastroenterology: { name: "இரைப்பை குடல் மருத்துவம்", location: "முதல் மாடி", description: "செரிமான அமைப்பு பராமரிப்பு" }
                 }
             },
             ar: {
@@ -702,7 +762,12 @@
                     radiology: { name: "الأشعة", location: "الطابق السفلي", description: "الأشعة السينية والتصوير" },
                     emergency: { name: "الطوارئ", location: "الطابق السفلي", description: "رعاية الطوارئ والصدمات" },
                     icucomplex: { name: "مجمع العناية المركزة", location: "الطابق الثالث", description: "العناية المركزة والرعاية الحرجة" },
-                    otcomplex: { name: "مجمع العمليات", location: "الطابق الثاني", description: "مجمع غرف العمليات" }
+                    otcomplex: { name: "مجمع العمليات", location: "الطابق الثاني", description: "مجمع غرف العمليات" },
+                    ipbilling: { name: "الفوترة الداخلية", location: "الطابق الأول", description: "فوترة المرضى الداخليين والمدفوعات" },
+                    bloodbank: { name: "بنك الدم", location: "الطابق الأول", description: "التبرع بالدم ونقل الدم" },
+                    urology: { name: "المسالك البولية", location: "الطابق الأول", description: "رعاية المسالك البولية والكلى" },
+                    dermatology: { name: "الجلدية", location: "الطابق الأول", description: "رعاية الجلد والشعر والأظافر" },
+                    gastroenterology: { name: "الجهاز الهضمي", location: "الطابق الأول", description: "رعاية الجهاز الهضمي" }
                 }
             }
         };
@@ -837,6 +902,31 @@
             document.getElementById('deptNameOTComplex').textContent = otcomplex.name;
             document.getElementById('deptFloorOTComplex').textContent = otcomplex.location;
             document.getElementById('deptDescOTComplex').textContent = otcomplex.description;
+
+            const ipbilling = t.dept.ipbilling;
+            document.getElementById('deptNameIPBilling').textContent = ipbilling.name;
+            document.getElementById('deptFloorIPBilling').textContent = ipbilling.location;
+            document.getElementById('deptDescIPBilling').textContent = ipbilling.description;
+
+            const bloodbank = t.dept.bloodbank;
+            document.getElementById('deptNameBloodBank').textContent = bloodbank.name;
+            document.getElementById('deptFloorBloodBank').textContent = bloodbank.location;
+            document.getElementById('deptDescBloodBank').textContent = bloodbank.description;
+
+            const urology = t.dept.urology;
+            document.getElementById('deptNameUrology').textContent = urology.name;
+            document.getElementById('deptFloorUrology').textContent = urology.location;
+            document.getElementById('deptDescUrology').textContent = urology.description;
+
+            const dermatology = t.dept.dermatology;
+            document.getElementById('deptNameDermatology').textContent = dermatology.name;
+            document.getElementById('deptFloorDermatology').textContent = dermatology.location;
+            document.getElementById('deptDescDermatology').textContent = dermatology.description;
+
+            const gastroenterology = t.dept.gastroenterology;
+            document.getElementById('deptNameGastroenterology').textContent = gastroenterology.name;
+            document.getElementById('deptFloorGastroenterology').textContent = gastroenterology.location;
+            document.getElementById('deptDescGastroenterology').textContent = gastroenterology.description;
         }
 
         function initializeSearch() {
@@ -895,6 +985,16 @@
                         window.location.href = 'icucomplex.html';
                     } else if (departmentName === 'otcomplex') {
                         window.location.href = 'otcomplex.html';
+                    } else if (departmentName === 'ipbilling') {
+                        window.location.href = 'ipbilling.html';
+                    } else if (departmentName === 'bloodbank') {
+                        window.location.href = 'bloodbank.html';
+                    } else if (departmentName === 'urology') {
+                        window.location.href = 'urology.html';
+                    } else if (departmentName === 'dermatology') {
+                        window.location.href = 'dermatology.html';
+                    } else if (departmentName === 'gastroenterology') {
+                        window.location.href = 'gastroenterology.html';
                     } else {
                         alert('Directions for ' + departmentName + ' coming soon!');
                     }
