@@ -569,7 +569,7 @@
             <p id="deptDescGastroenterology">Digestive system care</p>
         </div>
 
-        <!-- Dialysis (GROUND FLOOR) -->
+        <!-- Dialysis -->
         <div class="department-box" data-name="dialysis" data-keywords="dialysis kidney renal haemodialysis hemodialysis nephrology">
             <div class="department-icon">💉</div>
             <h3 id="deptNameDialysis">Dialysis</h3>
@@ -577,7 +577,7 @@
             <p id="deptDescDialysis">Kidney dialysis & renal care</p>
         </div>
 
-        <!-- Ophthalmology (GROUND FLOOR) -->
+        <!-- Ophthalmology -->
         <div class="department-box" data-name="ophthalmology" data-keywords="ophthalmology eye eyes vision cataract retina ophthalmologist eye checkup">
             <div class="department-icon">👁️</div>
             <h3 id="deptNameOphthalmology">Ophthalmology</h3>
@@ -599,6 +599,22 @@
             <h3 id="deptNameIPR">International Patient Relation</h3>
             <p class="department-location" id="deptFloorIPR">Ground Floor</p>
             <p id="deptDescIPR">International patient support & relations</p>
+        </div>
+
+        <!-- Oncology -->
+        <div class="department-box" data-name="oncology" data-keywords="oncology cancer chemo chemotherapy tumour tumor radiation oncologist">
+            <div class="department-icon">🎗️</div>
+            <h3 id="deptNameOncology">Oncology</h3>
+            <p class="department-location" id="deptFloorOncology">Ground Floor</p>
+            <p id="deptDescOncology">Cancer care & treatment</p>
+        </div>
+
+        <!-- Dental Sciences (COMBINED SINGLE DEPARTMENT, folder = images/dental/) -->
+        <div class="department-box" data-name="dental" data-keywords="dental sciences dental sciences dentist teeth tooth oral cavity root canal orthodontics science laboratory lab pathology biochemistry microbiology diagnostic">
+            <div class="department-icon">🦷</div>
+            <h3 id="deptNameDental">Dental Sciences</h3>
+            <p class="department-location" id="deptFloorDental">Ground Floor</p>
+            <p id="deptDescDental">Dental, oral & diagnostic sciences</p>
         </div>
 
     </div>
@@ -709,7 +725,9 @@
                     dialysis: { name: "Dialysis", location: "Ground Floor", description: "Kidney dialysis & renal care" },
                     ophthalmology: { name: "Ophthalmology", location: "Ground Floor", description: "Eye care & vision treatment" },
                     echsmedisep: { name: "ECHS / MEDISEP", location: "Ground Floor", description: "Ex-servicemen & state health scheme" },
-                    ipr: { name: "International Patient Relation", location: "Ground Floor", description: "International patient support & relations" }
+                    ipr: { name: "International Patient Relation", location: "Ground Floor", description: "International patient support & relations" },
+                    oncology: { name: "Oncology", location: "Ground Floor", description: "Cancer care & treatment" },
+                    dental: { name: "Dental Sciences", location: "Ground Floor", description: "Dental, oral & diagnostic sciences" }
                 }
             },
             hi: {
@@ -742,7 +760,9 @@
                     dialysis: { name: "डायलिसिस", location: "ग्राउंड फ्लोर", description: "किडनी डायलिसिस और गुर्दा देखभाल" },
                     ophthalmology: { name: "नेत्र रोग विज्ञान", location: "ग्राउंड फ्लोर", description: "आंखों की देखभाल और दृष्टि उपचार" },
                     echsmedisep: { name: "ईसीएचएस / मेडिसेप", location: "ग्राउंड फ्लोर", description: "भूतपूर्व सैनिक और राज्य स्वास्थ्य योजना" },
-                    ipr: { name: "अंतर्राष्ट्रीय रोगी संबंध (IPR)", location: "ग्राउंड फ्लोर", description: "अंतर्राष्ट्रीय रोगी सहायता और संबंध" }
+                    ipr: { name: "अंतर्राष्ट्रीय रोगी संबंध (IPR)", location: "ग्राउंड फ्लोर", description: "अंतर्राष्ट्रीय रोगी सहायता और संबंध" },
+                    oncology: { name: "ऑन्कोलॉजी", location: "ग्राउंड फ्लोर", description: "कैंसर देखभाल और उपचार" },
+                    dental: { name: "डेंटल साइंसेज", location: "ग्राउंड फ्लोर", description: "दंत, मौखिक और निदान विज्ञान" }
                 }
             },
             ml: {
@@ -775,7 +795,9 @@
                     dialysis: { name: "ഡയാലിസിസ്", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "വൃക്ക ഡയാലിസിസും റീനൽ പരിചരണവും" },
                     ophthalmology: { name: "ഒഫ്താൽമോളജി", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "കണ്ണ് പരിചരണവും കാഴ്ച ചികിത്സയും" },
                     echsmedisep: { name: "ഇസിഎച്ച്എസ് / മെഡിസെപ്പ്", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "മുൻ സൈനികർക്കും സംസ്ഥാന ആരോഗ്യ പദ്ധതിക്കും" },
-                    ipr: { name: "ഇന്റർനാഷണൽ പേഷ്യന്റ് റിലേഷൻ", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "അന്താരാഷ്ട്ര രോഗി പിന്തുണയും ബന്ധവും" }
+                    ipr: { name: "ഇന്റർനാഷണൽ പേഷ്യന്റ് റിലേഷൻ", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "അന്താരാഷ്ട്ര രോഗി പിന്തുണയും ബന്ധവും" },
+                    oncology: { name: "ഓങ്കോളജി", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "ക്യാൻസർ പരിചരണവും ചികിത്സയും" },
+                    dental: { name: "ഡെന്റൽ സയൻസസ്", location: "ഗ്രൗണ്ട് ഫ്ലോർ", description: "ദന്ത, വായ & ഡയഗ്നോസ്റ്റിക് സയൻസസ്" }
                 }
             },
             ta: {
@@ -808,7 +830,9 @@
                     dialysis: { name: "டயாலிசிஸ்", location: "தரை தளம்", description: "சிறுநீரக டயாலிசிஸ் & சிறுநீரக பராமரிப்பு" },
                     ophthalmology: { name: "கண் மருத்துவம்", location: "தரை தளம்", description: "கண் பராமரிப்பு & பார்வை சிகிச்சை" },
                     echsmedisep: { name: "இசிஎச்சிஎஸ் / மெடிசெப்", location: "தரை தளம்", description: "முன்னாள் படையினர் & மாநில சுகாதார திட்டம்" },
-                    ipr: { name: "சர்வதேச நோயாளி உறவு", location: "தரை தளம்", description: "சர்வதேச நோயாளி ஆதரவு & உறவுகள்" }
+                    ipr: { name: "சர்வதேச நோயாளி உறவு", location: "தரை தளம்", description: "சர்வதேச நோயாளி ஆதரவு & உறவுகள்" },
+                    oncology: { name: "புற்றுநோயியல்", location: "தரை தளம்", description: "புற்றுநோய் பராமரிப்பு & சிகிச்சை" },
+                    dental: { name: "பல் மருத்துவம் & அறிவியல்", location: "தரை தளம்", description: "பல், வாய்வழி & நோயறிதல் அறிவியல்" }
                 }
             },
             ar: {
@@ -841,7 +865,9 @@
                     dialysis: { name: "غسيل الكلى", location: "الطابق الأرضي", description: "غسيل الكلى ورعاية الكلى" },
                     ophthalmology: { name: "طب العيون", location: "الطابق الأرضي", description: "رعاية العيون وعلاج الرؤية" },
                     echsmedisep: { name: "ECHS / MEDISEP", location: "الطابق الأرضي", description: "المتقاعدون العسكريون ونظام التأمين الصحي الحكومي" },
-                    ipr: { name: "علاقات المرضى الدوليين", location: "الطابق الأرضي", description: "دعم وعلاقات المرضى الدوليين" }
+                    ipr: { name: "علاقات المرضى الدوليين", location: "الطابق الأرضي", description: "دعم وعلاقات المرضى الدوليين" },
+                    oncology: { name: "طب الأورام", location: "الطابق الأرضي", description: "رعاية وعلاج السرطان" },
+                    dental: { name: "علوم طب الأسنان", location: "الطابق الأرضي", description: "طب الأسنان والفم وعلوم التشخيص" }
                 }
             }
         };
@@ -1021,6 +1047,16 @@
             document.getElementById('deptNameIPR').textContent = ipr.name;
             document.getElementById('deptFloorIPR').textContent = ipr.location;
             document.getElementById('deptDescIPR').textContent = ipr.description;
+
+            const oncology = t.dept.oncology;
+            document.getElementById('deptNameOncology').textContent = oncology.name;
+            document.getElementById('deptFloorOncology').textContent = oncology.location;
+            document.getElementById('deptDescOncology').textContent = oncology.description;
+
+            const dental = t.dept.dental;
+            document.getElementById('deptNameDental').textContent = dental.name;
+            document.getElementById('deptFloorDental').textContent = dental.location;
+            document.getElementById('deptDescDental').textContent = dental.description;
         }
 
         function initializeSearch() {
@@ -1097,6 +1133,10 @@
                         window.location.href = 'echsmedisep.html';
                     } else if (departmentName === 'ipr') {
                         window.location.href = 'ipr.html';
+                    } else if (departmentName === 'oncology') {
+                        window.location.href = 'oncology.html';
+                    } else if (departmentName === 'dental') {
+                        window.location.href = 'dental.html';
                     } else {
                         alert('Directions for ' + departmentName + ' coming soon!');
                     }
